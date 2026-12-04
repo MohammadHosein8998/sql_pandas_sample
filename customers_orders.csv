@@ -1,0 +1,13 @@
+customer_id,name,family,product,quantity,price
+1,ali,alipour,book,3,19
+1,ali,alipour,notebook,1,20
+2,reza,rezai,pencil,2,17
+2,reza,rezai,pen,3,30
+2,reza,rezai,book,3,21
+3,omid,hosseini,notebook,3,30
+4,ahmad,ahmadi,pencil,3,42
+4,ahmad,ahmadi,notebook,1,41
+4,ahmad,ahmadi,pen,3,19
+4,ahmad,ahmadi,book,2,19
+1,ali,alipour,book,3,46
+1,ali,alipour,pen,4,13
